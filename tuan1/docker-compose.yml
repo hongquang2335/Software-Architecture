@@ -1,0 +1,10 @@
+version: "3"
+services:
+  vnc-desktop:
+    build: .
+    container_name: vnc-desktop
+    ports:
+      - "2222:22"
+      - "5901:5901"
+    volumes:
+      - ./data:/home/docker/data
